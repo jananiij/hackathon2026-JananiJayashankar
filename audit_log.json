@@ -1,0 +1,1490 @@
+{
+  "ticket_id": "TKT-001",
+  "timestamp": "2026-04-19 18:37:46.144154",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.35
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1001"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1001",
+        "customer_id": "C001",
+        "product_id": "P001",
+        "quantity": 1,
+        "amount": 129.99,
+        "status": "delivered",
+        "order_date": "2024-02-10",
+        "delivery_date": "2024-02-14",
+        "return_deadline": "2024-03-15",
+        "refund_status": null,
+        "notes": "Delivered on time. No issues logged at delivery."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C001",
+        "name": "Alice Turner",
+        "email": "alice.turner@email.com",
+        "phone": "+1-415-555-0101",
+        "tier": "vip",
+        "member_since": "2019-03-12",
+        "total_orders": 47,
+        "total_spent": 6840.5,
+        "address": {
+          "street": "12 Maple Avenue",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip": "94102"
+        },
+        "notes": "Long-standing VIP. Has had 2 refunds in the past year, both approved."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P001",
+        "name": "ProSound Wireless Headphones",
+        "category": "electronics",
+        "price": 129.99,
+        "warranty_months": 12,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Return not accepted if seal is broken unless item is defective."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "deny_return"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-002",
+  "timestamp": "2026-04-19 18:37:46.152211",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.32
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1002"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1002",
+        "customer_id": "C002",
+        "product_id": "P006",
+        "quantity": 1,
+        "amount": 249.99,
+        "status": "delivered",
+        "order_date": "2024-03-01",
+        "delivery_date": "2024-03-04",
+        "return_deadline": "2024-03-19",
+        "refund_status": null,
+        "notes": "High-value item. 15-day return window applies."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C002",
+        "name": "Bob Mendes",
+        "email": "bob.mendes@email.com",
+        "phone": "+1-212-555-0198",
+        "tier": "standard",
+        "member_since": "2023-10-05",
+        "total_orders": 3,
+        "total_spent": 210.0,
+        "address": {
+          "street": "88 Birch Street",
+          "city": "New York",
+          "state": "NY",
+          "zip": "10001"
+        },
+        "notes": "New customer. No prior refund history."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P006",
+        "name": "PulseX Smart Watch",
+        "category": "electronics",
+        "price": 249.99,
+        "warranty_months": 12,
+        "return_window_days": 15,
+        "returnable": true,
+        "notes": "Only 15-day return window due to high-value electronics policy. Warranty covers hardware defects."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "deny_return"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-003",
+  "timestamp": "2026-04-19 18:37:46.160597",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.35
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1003"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1003",
+        "customer_id": "C003",
+        "product_id": "P003",
+        "quantity": 1,
+        "amount": 199.99,
+        "status": "delivered",
+        "order_date": "2024-01-05",
+        "delivery_date": "2024-01-09",
+        "return_deadline": "2024-02-08",
+        "refund_status": null,
+        "notes": "Return window has expired. Warranty still active until 2026-01-09."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C003",
+        "name": "Carol Nguyen",
+        "email": "carol.nguyen@email.com",
+        "phone": "+1-312-555-0143",
+        "tier": "premium",
+        "member_since": "2021-06-18",
+        "total_orders": 22,
+        "total_spent": 3120.75,
+        "address": {
+          "street": "45 Oak Lane",
+          "city": "Chicago",
+          "state": "IL",
+          "zip": "60601"
+        },
+        "notes": "Premium member. Prefers email communication."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P003",
+        "name": "BrewMaster 3000 Coffee Maker",
+        "category": "home_appliances",
+        "price": 199.99,
+        "warranty_months": 24,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Warranty covers manufacturing defects only. Does not cover user damage."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "decision": "damaged_item"
+    },
+    {
+      "refund_check": false
+    },
+    {
+      "final_decision": "deny_refund"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-004",
+  "timestamp": "2026-04-19 18:37:46.169137",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "high"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.39
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1004"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1004",
+        "customer_id": "C004",
+        "product_id": "P002",
+        "quantity": 1,
+        "amount": 89.99,
+        "status": "delivered",
+        "order_date": "2024-02-20",
+        "delivery_date": "2024-02-24",
+        "return_deadline": "2024-03-25",
+        "refund_status": null,
+        "notes": "Customer requested size exchange via chat but no formal return initiated."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C004",
+        "name": "David Park",
+        "email": "david.park@email.com",
+        "phone": "+1-206-555-0177",
+        "tier": "standard",
+        "member_since": "2022-01-30",
+        "total_orders": 9,
+        "total_spent": 780.2,
+        "address": {
+          "street": "300 Pine Road",
+          "city": "Seattle",
+          "state": "WA",
+          "zip": "98101"
+        },
+        "notes": "Has raised 1 chargeback dispute in the past \u00e2\u20ac\u201d resolved in ShopWave's favour."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P002",
+        "name": "SwiftRun Pro Running Shoes",
+        "category": "footwear",
+        "price": 89.99,
+        "warranty_months": 0,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Must be unworn and in original packaging. No return if used outdoors."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "deny_return"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-005",
+  "timestamp": "2026-04-19 18:37:46.179709",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "high"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.4
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1005"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1005",
+        "customer_id": "C005",
+        "product_id": "P008",
+        "quantity": 2,
+        "amount": 159.98,
+        "status": "delivered",
+        "order_date": "2023-12-15",
+        "delivery_date": "2023-12-19",
+        "return_deadline": "2024-01-18",
+        "refund_status": null,
+        "notes": "Return window expired. VIP customer with pre-approved extended return exception on file."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C005",
+        "name": "Emma Collins",
+        "email": "emma.collins@email.com",
+        "phone": "+1-512-555-0165",
+        "tier": "vip",
+        "member_since": "2018-11-02",
+        "total_orders": 91,
+        "total_spent": 14220.0,
+        "address": {
+          "street": "7 Sunset Blvd",
+          "city": "Austin",
+          "state": "TX",
+          "zip": "73301"
+        },
+        "notes": "Highest lifetime value customer. Has a standing exception for extended return windows pre-approved by management."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P008",
+        "name": "BoomBox Mini Bluetooth Speaker",
+        "category": "electronics",
+        "price": 79.99,
+        "warranty_months": 12,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Return not accepted if device has been registered online."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-006",
+  "timestamp": "2026-04-19 18:37:46.188774",
+  "steps": [
+    {
+      "rule_based_category": "cancellation",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "cancellation",
+      "confidence": 0.35
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "decision": "missing_order_id"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-007",
+  "timestamp": "2026-04-19 18:37:46.198337",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.39
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1007"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1007",
+        "customer_id": "C007",
+        "product_id": "P004",
+        "quantity": 1,
+        "amount": 49.99,
+        "status": "delivered",
+        "order_date": "2024-02-01",
+        "delivery_date": "2024-02-05",
+        "return_deadline": "2024-04-05",
+        "refund_status": null,
+        "notes": "60-day return window applies for this product category."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C007",
+        "name": "Grace Patel",
+        "email": "grace.patel@email.com",
+        "phone": "+1-617-555-0134",
+        "tier": "premium",
+        "member_since": "2020-08-22",
+        "total_orders": 35,
+        "total_spent": 4890.0,
+        "address": {
+          "street": "56 Willow Way",
+          "city": "Boston",
+          "state": "MA",
+          "zip": "02101"
+        },
+        "notes": "Premium member. Has submitted 4 refund requests \u00e2\u20ac\u201d all legitimate, all approved."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P004",
+        "name": "ErgoLift Laptop Stand",
+        "category": "electronics_accessories",
+        "price": 49.99,
+        "warranty_months": 6,
+        "return_window_days": 60,
+        "returnable": true,
+        "notes": "Extended 60-day return window applies to this product category."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-008",
+  "timestamp": "2026-04-19 18:37:46.208900",
+  "steps": [
+    {
+      "rule_based_category": "defect",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "defect",
+      "confidence": 0.42
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1008"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1008",
+        "customer_id": "C008",
+        "product_id": "P007",
+        "quantity": 1,
+        "amount": 44.99,
+        "status": "delivered",
+        "order_date": "2024-03-05",
+        "delivery_date": "2024-03-08",
+        "return_deadline": "2024-04-07",
+        "refund_status": null,
+        "notes": "Item reported as damaged on arrival by customer via email. No formal claim opened."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C008",
+        "name": "Henry Marsh",
+        "email": "henry.marsh@email.com",
+        "phone": "+1-303-555-0188",
+        "tier": "standard",
+        "member_since": "2022-05-19",
+        "total_orders": 14,
+        "total_spent": 1120.6,
+        "address": {
+          "street": "210 Cedar Drive",
+          "city": "Denver",
+          "state": "CO",
+          "zip": "80201"
+        },
+        "notes": "Regular customer. No flags."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P007",
+        "name": "LumiDesk LED Desk Lamp",
+        "category": "home",
+        "price": 44.99,
+        "warranty_months": 12,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Standard return policy applies."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "decision": "damaged_item"
+    },
+    {
+      "refund_check": false
+    },
+    {
+      "final_decision": "deny_refund"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-009",
+  "timestamp": "2026-04-19 18:37:46.440761",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.37
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1009"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1009",
+        "customer_id": "C009",
+        "product_id": "P001",
+        "quantity": 1,
+        "amount": 129.99,
+        "status": "delivered",
+        "order_date": "2024-02-25",
+        "delivery_date": "2024-02-28",
+        "return_deadline": "2024-03-29",
+        "refund_status": "refunded",
+        "notes": "Refund already processed on 2024-03-02 for this order. Full amount returned."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C009",
+        "name": "Irene Castillo",
+        "email": "irene.castillo@email.com",
+        "phone": "+1-713-555-0156",
+        "tier": "premium",
+        "member_since": "2021-02-10",
+        "total_orders": 28,
+        "total_spent": 3670.9,
+        "address": {
+          "street": "88 Rosewood Court",
+          "city": "Houston",
+          "state": "TX",
+          "zip": "77001"
+        },
+        "notes": "Premium member. Has reported 2 damaged item incidents \u00e2\u20ac\u201d both verified."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P001",
+        "name": "ProSound Wireless Headphones",
+        "category": "electronics",
+        "price": 129.99,
+        "warranty_months": 12,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Return not accepted if seal is broken unless item is defective."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "already_refunded"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-010",
+  "timestamp": "2026-04-19 18:37:46.449876",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.41
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1010"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1010",
+        "customer_id": "C010",
+        "product_id": "P003",
+        "quantity": 1,
+        "amount": 199.99,
+        "status": "shipped",
+        "order_date": "2024-03-12",
+        "delivery_date": null,
+        "return_deadline": null,
+        "refund_status": null,
+        "notes": "In transit. Expected delivery 2024-03-16. Tracking: TRK-88291."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C010",
+        "name": "James Wu",
+        "email": "james.wu@email.com",
+        "phone": "+1-858-555-0199",
+        "tier": "standard",
+        "member_since": "2023-03-28",
+        "total_orders": 6,
+        "total_spent": 430.15,
+        "address": {
+          "street": "40 Harbor View",
+          "city": "San Diego",
+          "state": "CA",
+          "zip": "92101"
+        },
+        "notes": "No issues on record."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P003",
+        "name": "BrewMaster 3000 Coffee Maker",
+        "category": "home_appliances",
+        "price": 199.99,
+        "warranty_months": 24,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Warranty covers manufacturing defects only. Does not cover user damage."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-011",
+  "timestamp": "2026-04-19 18:37:46.458922",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.36
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1011"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1011",
+        "customer_id": "C001",
+        "product_id": "P006",
+        "quantity": 1,
+        "amount": 249.99,
+        "status": "delivered",
+        "order_date": "2024-03-08",
+        "delivery_date": "2024-03-11",
+        "return_deadline": "2024-03-26",
+        "refund_status": null,
+        "notes": "Customer reported receiving wrong colour variant. Correct order was Blue, received Black."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C001",
+        "name": "Alice Turner",
+        "email": "alice.turner@email.com",
+        "phone": "+1-415-555-0101",
+        "tier": "vip",
+        "member_since": "2019-03-12",
+        "total_orders": 47,
+        "total_spent": 6840.5,
+        "address": {
+          "street": "12 Maple Avenue",
+          "city": "San Francisco",
+          "state": "CA",
+          "zip": "94102"
+        },
+        "notes": "Long-standing VIP. Has had 2 refunds in the past year, both approved."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P006",
+        "name": "PulseX Smart Watch",
+        "category": "electronics",
+        "price": 249.99,
+        "warranty_months": 12,
+        "return_window_days": 15,
+        "returnable": true,
+        "notes": "Only 15-day return window due to high-value electronics policy. Warranty covers hardware defects."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-012",
+  "timestamp": "2026-04-19 18:37:46.471066",
+  "steps": [
+    {
+      "rule_based_category": "cancellation",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "cancellation",
+      "confidence": 0.35
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1012"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1012",
+        "customer_id": "C003",
+        "product_id": "P002",
+        "quantity": 1,
+        "amount": 89.99,
+        "status": "processing",
+        "order_date": "2024-03-14",
+        "delivery_date": null,
+        "return_deadline": null,
+        "refund_status": null,
+        "notes": "Order placed but not yet shipped. Customer can cancel free of charge."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C003",
+        "name": "Carol Nguyen",
+        "email": "carol.nguyen@email.com",
+        "phone": "+1-312-555-0143",
+        "tier": "premium",
+        "member_since": "2021-06-18",
+        "total_orders": 22,
+        "total_spent": 3120.75,
+        "address": {
+          "street": "45 Oak Lane",
+          "city": "Chicago",
+          "state": "IL",
+          "zip": "60601"
+        },
+        "notes": "Premium member. Prefers email communication."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P002",
+        "name": "SwiftRun Pro Running Shoes",
+        "category": "footwear",
+        "price": 89.99,
+        "warranty_months": 0,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Must be unworn and in original packaging. No return if used outdoors."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "cancel_allowed"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-013",
+  "timestamp": "2026-04-19 18:37:46.479595",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.36
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1013"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1013",
+        "customer_id": "C007",
+        "product_id": "P008",
+        "quantity": 1,
+        "amount": 79.99,
+        "status": "delivered",
+        "order_date": "2024-01-20",
+        "delivery_date": "2024-01-24",
+        "return_deadline": "2024-02-23",
+        "refund_status": null,
+        "notes": "Return window expired. Device was registered online by customer on 2024-01-25. Non-returnable per policy."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C007",
+        "name": "Grace Patel",
+        "email": "grace.patel@email.com",
+        "phone": "+1-617-555-0134",
+        "tier": "premium",
+        "member_since": "2020-08-22",
+        "total_orders": 35,
+        "total_spent": 4890.0,
+        "address": {
+          "street": "56 Willow Way",
+          "city": "Boston",
+          "state": "MA",
+          "zip": "02101"
+        },
+        "notes": "Premium member. Has submitted 4 refund requests \u00e2\u20ac\u201d all legitimate, all approved."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P008",
+        "name": "BoomBox Mini Bluetooth Speaker",
+        "category": "electronics",
+        "price": 79.99,
+        "warranty_months": 12,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Return not accepted if device has been registered online."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-014",
+  "timestamp": "2026-04-19 18:37:46.598149",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.4
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1014"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1014",
+        "customer_id": "C008",
+        "product_id": "P006",
+        "quantity": 1,
+        "amount": 249.99,
+        "status": "delivered",
+        "order_date": "2024-03-01",
+        "delivery_date": "2024-03-04",
+        "return_deadline": "2024-03-19",
+        "refund_status": null,
+        "notes": "Within return window. No issues logged."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C008",
+        "name": "Henry Marsh",
+        "email": "henry.marsh@email.com",
+        "phone": "+1-303-555-0188",
+        "tier": "standard",
+        "member_since": "2022-05-19",
+        "total_orders": 14,
+        "total_spent": 1120.6,
+        "address": {
+          "street": "210 Cedar Drive",
+          "city": "Denver",
+          "state": "CO",
+          "zip": "80201"
+        },
+        "notes": "Regular customer. No flags."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P006",
+        "name": "PulseX Smart Watch",
+        "category": "electronics",
+        "price": 249.99,
+        "warranty_months": 12,
+        "return_window_days": 15,
+        "returnable": true,
+        "notes": "Only 15-day return window due to high-value electronics policy. Warranty covers hardware defects."
+      }
+    },
+    {
+      "decision": "general_query"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-015",
+  "timestamp": "2026-04-19 18:37:46.609217",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.37
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1015"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1015",
+        "customer_id": "C005",
+        "product_id": "P003",
+        "quantity": 1,
+        "amount": 199.99,
+        "status": "delivered",
+        "order_date": "2024-02-18",
+        "delivery_date": "2024-02-22",
+        "return_deadline": "2024-03-23",
+        "refund_status": null,
+        "notes": "Item arrived with cracked water tank. Customer sent photo evidence."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C005",
+        "name": "Emma Collins",
+        "email": "emma.collins@email.com",
+        "phone": "+1-512-555-0165",
+        "tier": "vip",
+        "member_since": "2018-11-02",
+        "total_orders": 91,
+        "total_spent": 14220.0,
+        "address": {
+          "street": "7 Sunset Blvd",
+          "city": "Austin",
+          "state": "TX",
+          "zip": "73301"
+        },
+        "notes": "Highest lifetime value customer. Has a standing exception for extended return windows pre-approved by management."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P003",
+        "name": "BrewMaster 3000 Coffee Maker",
+        "category": "home_appliances",
+        "price": 199.99,
+        "warranty_months": 24,
+        "return_window_days": 30,
+        "returnable": true,
+        "notes": "Warranty covers manufacturing defects only. Does not cover user damage."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "decision": "damaged_item"
+    },
+    {
+      "refund_check": false
+    },
+    {
+      "final_decision": "deny_refund"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-016",
+  "timestamp": "2026-04-19 18:37:46.619365",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.39
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "decision": "missing_order_id"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-017",
+  "timestamp": "2026-04-19 18:37:46.626928",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.39
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-9999"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": null
+    },
+    {
+      "decision": "order_not_found"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-018",
+  "timestamp": "2026-04-19 18:37:46.638524",
+  "steps": [
+    {
+      "rule_based_category": "refund",
+      "urgency": "high"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "refund",
+      "confidence": 0.33
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "extracted_order_id": "ORD-1002"
+    },
+    {
+      "thought": "Fetch order details"
+    },
+    {
+      "action": "get_order",
+      "result": {
+        "order_id": "ORD-1002",
+        "customer_id": "C002",
+        "product_id": "P006",
+        "quantity": 1,
+        "amount": 249.99,
+        "status": "delivered",
+        "order_date": "2024-03-01",
+        "delivery_date": "2024-03-04",
+        "return_deadline": "2024-03-19",
+        "refund_status": null,
+        "notes": "High-value item. 15-day return window applies."
+      }
+    },
+    {
+      "thought": "Fetch customer"
+    },
+    {
+      "action": "get_customer",
+      "result": {
+        "customer_id": "C002",
+        "name": "Bob Mendes",
+        "email": "bob.mendes@email.com",
+        "phone": "+1-212-555-0198",
+        "tier": "standard",
+        "member_since": "2023-10-05",
+        "total_orders": 3,
+        "total_spent": 210.0,
+        "address": {
+          "street": "88 Birch Street",
+          "city": "New York",
+          "state": "NY",
+          "zip": "10001"
+        },
+        "notes": "New customer. No prior refund history."
+      }
+    },
+    {
+      "thought": "Fetch product"
+    },
+    {
+      "action": "get_product",
+      "result": {
+        "product_id": "P006",
+        "name": "PulseX Smart Watch",
+        "category": "electronics",
+        "price": 249.99,
+        "warranty_months": 12,
+        "return_window_days": 15,
+        "returnable": true,
+        "notes": "Only 15-day return window due to high-value electronics policy. Warranty covers hardware defects."
+      }
+    },
+    {
+      "thought": "Deciding action"
+    },
+    {
+      "final_decision": "deny_return"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-019",
+  "timestamp": "2026-04-19 18:37:46.647104",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.37
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "decision": "missing_order_id"
+    }
+  ]
+}
+{
+  "ticket_id": "TKT-020",
+  "timestamp": "2026-04-19 18:37:46.656747",
+  "steps": [
+    {
+      "rule_based_category": "general",
+      "urgency": "medium"
+    },
+    {
+      "thought": "Classify ticket using ML model"
+    },
+    {
+      "fallback": "rule_based_used"
+    },
+    {
+      "final_category": "general",
+      "confidence": 0.45
+    },
+    {
+      "thought": "Extract order ID from ticket"
+    },
+    {
+      "decision": "missing_order_id"
+    }
+  ]
+}
